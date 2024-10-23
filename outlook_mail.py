@@ -166,6 +166,7 @@ def process_inbox(account_email: str, 요청자리스트, 메일_상태, 다운�
                         if save_button.Exists():
                             save_button.Click()
                             time.sleep(1)
+                            
                         
                     
                 #     # 메일 더블 클릭하여 상세보기 창 열기
