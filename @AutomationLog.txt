@@ -1,0 +1,2 @@
+2024-10-23 11:23:58.817 outlook_mail.py[64] process_inbox -> Find Control Timeout(10s): {Name: 'FW: DINTEC - INQUIRY(FB24248151) NORDIC ODIN / OSHIMA SHIPBUILDING 10759 (IMO:9687239) _00154', ControlType: ListItemControl}
+2024-10-23 11:25:01.667 outlook_mail.py[64] process_inbox -> Find Control Timeout(10s): {Name: 'FW: DINTEC - INQUIRY(FB24248151) NORDIC ODIN / OSHIMA SHIPBUILDING 10759 (IMO:9687239) _00154', ControlType: ListItemControl}
